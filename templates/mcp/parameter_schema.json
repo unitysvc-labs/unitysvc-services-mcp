@@ -1,0 +1,52 @@
+{
+  "properties": {
+    "authentication": {
+      "default": "none",
+      "enum": [
+        "apikey",
+        "none"
+      ],
+      "type": "string"
+    },
+    "base_url_secret_name": {
+      "default": "",
+      "pattern": "^([A-Z_][A-Z0-9_]*)?$",
+      "type": "string"
+    },
+    "description": {
+      "default": "MCP server.",
+      "type": "string"
+    },
+    "display_name": {
+      "default": "Example MCP",
+      "type": "string"
+    },
+    "logo": {
+      "default": "",
+      "type": "string"
+    },
+    "name": {
+      "default": "labs/example-mcp",
+      "type": "string"
+    },
+    "namespace": {
+      "default": "example",
+      "pattern": "^[a-z0-9][a-z0-9_]{0,23}$",
+      "type": "string"
+    },
+    "secret_name": {
+      "default": "",
+      "pattern": "^([A-Z_][A-Z0-9_]*)?$",
+      "type": "string"
+    },
+    "summary": {
+      "default": "MCP server.",
+      "type": "string"
+    },
+    "upstream_url": {
+      "default": "https://example.com/mcp",
+      "type": "string"
+    }
+  },
+  "type": "object"
+}
